@@ -43,7 +43,7 @@ import tseslint from 'typescript-eslint';
 
 export default defineConfig(
   js.configs.recommended,
-  tsjs.configs.recommended,
+  tseslint.configs.recommended,
 );
 ```
 
@@ -77,7 +77,7 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   js.configs.recommended,
-  tsjs.configs.recommended,
+  tseslint.configs.recommended,
   {
     /*... */
   },
@@ -97,7 +97,7 @@ import tseslint from 'typescript-eslint';
 /** @type {import('@typescript-eslint/utils').TSESLint.FlatConfig.ConfigFile} */
 export default [
   js.configs.recommended,
-  ...tsjs.configs.recommended,
+  ...tseslint.configs.recommended,
   {
     /*... */
   },
@@ -124,7 +124,7 @@ export default tseslint.config({
   files: ['**/*.ts'],
   extends: [
     js.configs.recommended,
-    tsjs.configs.recommended,
+    tseslint.configs.recommended,
   ],
   rules: {
     '@typescript-eslint/array-type': 'error',
@@ -137,7 +137,7 @@ export default tseslint.config({
 export default [
   ...[
     js.configs.recommended,
-    ...tsjs.configs.recommended,
+    ...tseslint.configs.recommended,
   ].map(conf => ({
     ...conf,
     files: ['**/*.ts'],
@@ -159,7 +159,7 @@ For example, in codebases with type-aware linting, a config object like the foll
 ```js
 export default tseslint.config({
   files: ['**/*.js'],
-  extends: [tsjs.configs.disableTypeChecked],
+  extends: [tseslint.configs.disableTypeChecked],
   rules: {
     // turn off other type-aware rules
     'other-plugin/typed-rule': 'off',
@@ -330,7 +330,7 @@ export default defineConfig(
   {
     // disable type-aware linting on JS files
     files: ['**/*.js'],
-    extends: [tsjs.configs.disableTypeChecked],
+    extends: [tseslint.configs.disableTypeChecked],
   },
   {
     // enable jest rules on test files

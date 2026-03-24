@@ -218,7 +218,7 @@ We recommend doing so by enabling [`parserOptions.projectService`](/packages/par
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  eslint.configs.recommended,
+  js.configs.recommended,
   ...tseslint.configs.recommendedTypeChecked,
   {
     languageOptions: {

@@ -34,7 +34,7 @@ export interface ConfigWithExtends extends TSESLint.FlatConfig.Config {
    *   files: ['** /*.ts'],
    *   extends: [
    *     js.configs.recommended,
-   *     tsjs.configs.recommended,
+   *     tseslint.configs.recommended,
    *   ],
    *   rules: {
    *     '@typescript-eslint/array-type': 'error',
@@ -49,7 +49,7 @@ export interface ConfigWithExtends extends TSESLint.FlatConfig.Config {
    *     ...js.configs.recommended,
    *     files: ['** /*.ts'],
    *   },
-   *   ...tsjs.configs.recommended.map(conf => ({
+   *   ...tseslint.configs.recommended.map(conf => ({
    *     ...conf,
    *     files: ['** /*.ts'],
    *   })),
@@ -80,7 +80,7 @@ export type ConfigArray = TSESLint.FlatConfig.ConfigArray;
  *
  * export default tseslint.config(
  *   js.configs.recommended,
- *   tsjs.configs.recommended,
+ *   tseslint.configs.recommended,
  *   {
  *     rules: {
  *       '@typescript-eslint/array-type': 'error',
